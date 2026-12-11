@@ -4,6 +4,188 @@
 
 <main>
 	<section>
+		<h2>Výzva na obranu vysokých škol</h2>
+		<span class="text-left">
+			<p>
+				Vyzýváme studenty, akademické pracovníky, zaměstnance vysokých škol, absolventy, rodiče,
+				prarodiče i širokou veřejnost, aby se postavili proti chystanému věcnému záměru nového
+				zákona o vysokých školách.
+			</p>
+			<p>
+				Vyzýváme všechny občany, aby požadovali zachování autonomie vysokých škol, respekt k nálezu
+				Ústavního soudu České republiky a otevřenou veřejnou diskusi o budoucnosti českého vysokého
+				školství.
+			</p>
+			<p>
+				Vyzýváme veřejnost, aby odmítla oslabování akademické samosprávy, rozšiřování zbytečné
+				byrokracie a vytváření nových mocenských struktur, které nepřinášejí lepší vzdělávání ani
+				kvalitnější výzkum.
+			</p>
+			<p>Autonomie univerzit není výsadou akademiků.</p>
+			<p>Je součástí ústavního pořádku České republiky.</p>
+			<p>Je součástí evropské demokratické tradice.</p>
+			<p>Je jednou z pojistek svobody nás všech.</p>
+			<p>Když slábne autonomie univerzit, slábne i demokracie.</p>
+			<p>
+				Dne 7. 12. 2026<br />
+				Koordinační tým<br />
+				Výboru solidarity studentů
+			</p>
+		</span>
+	</section>
+
+	<section>
+		<h2>OBRANA AUTONOMIE UNIVERZIT JE OBRANOU DEMOKRACIE!</h2>
+		<h3>PROHLÁŠENÍ VÝBORU SOLIDARITY STUDENTŮ</h3>
+		<span class="text-left">
+			<p>
+				Výbor solidarity studentů důrazně protestuje proti snaze vlády prosadit <b
+					>chystaný věcný záměr nového zákona o vysokých školách</b
+				> (č. j. MSMT-17108/2026-3).
+			</p>
+			<p>
+				<b
+					>Varujeme, že chystaný věcný záměr nového zákona o vysokých školách není pouhou reformou
+					vzdělávání. Jde o zásah do systému akademické samosprávy budovaného po desetiletí
+					demokratického vývoje a navazujícího na staletou evropskou tradici svobodných univerzit.</b
+				>
+			</p>
+			<p>
+				<b
+					>Upozorňujeme, že změny obsažené v chystaném věcném záměru jsou v rozporu s principy
+					chráněnými Listinou základních práv a svobod i s judikaturou Ústavního soudu České
+					republiky.</b
+				>
+			</p>
+			<p>
+				Článek 15 odst. 2 Listiny základních práv a svobod výslovně stanoví, že vysoké školy jsou
+				samosprávnými institucemi.
+			</p>
+			<p>
+				Tento princip potvrdil také Ústavní soud České republiky ve svém nálezu ze dne 13. března
+				2008, sp. zn. Pl. ÚS 25/07 (160/2008 Sb.), v němž zdůraznil, že autonomie vysokých škol a
+				akademická samospráva představují ústavně chráněné hodnoty sloužící ochraně svobody
+				vzdělávání, vědeckého bádání a demokratické společnosti.
+			</p>
+			<p>
+				<b
+					>Varujeme, že chystaný věcný záměr otevírá cestu k omezení těchto ústavně chráněných
+					principů.</b
+				>
+			</p>
+			<p>
+				Současně upozorňujeme, že změny obsažené v chystaném věcném záměru nejsou v souladu s
+				evropským pojetím institucionální autonomie vysokých škol a s principy, na nichž stojí
+				moderní evropské univerzitní vzdělávání.
+			</p>
+			<p><b>Závažný je nejen obsah chystaného věcného záměru, ale i způsob jeho prosazování.</b></p>
+			<p>
+				Varujeme, že chystaný věcný záměr s mimořádně závažnými důsledky pro fungování vysokých škol
+				byl předložen s minimálním časovým prostorem pro odbornou i veřejnou diskusi. Reforma, která
+				může zásadně proměnit fungování českých univerzit na několik generací dopředu, byla
+				předložena k připomínkám v nejkratší možné lhůtě pouhých čtrnácti dnů.
+			</p>
+			<p>
+				Odmítáme představu, že o budoucnosti českého vysokého školství lze rozhodnout bez otevřené
+				odborné diskuse a bez skutečné možnosti akademické obce vyjádřit své stanovisko. Je
+				nepřijatelné, aby se o osudu systému akademické samosprávy budovaného po desetiletí
+				demokratického vývoje a navazujícího na staletou evropskou univerzitní tradici rozhodovalo
+				rychleji, než se běžně projednávají mnohem méně významné legislativní změny.
+			</p>
+			<p>
+				Demokratická společnost se nepozná podle toho, jak rychle přijímá reformy. Pozná se podle
+				toho, jak otevřeně, odpovědně a transparentně o nich vede veřejnou debatu.
+			</p>
+		</span>
+		<h3>Co přináší chystaný věcný záměr?</h3>
+		<span class="text-left">
+			<h4>Oslabování akademické samosprávy</h4>
+			<p>Chystaný věcný záměr ruší zákonnou garanci existence fakultních akademických senátů.</p>
+			<p>
+				Současně odnímá fakultám možnost demokraticky rozhodovat o vlastním vedení a oslabuje
+				postavení demokraticky volených orgánů akademické obce.
+			</p>
+			<p>Děkani již nemají být voleni fakultními senáty, ale jmenováni a odvoláváni rektorem.</p>
+			<p>
+				Takový krok představuje zásadní odklon od principu akademické samosprávy, který je jedním ze
+				základních pilířů českého i evropského univerzitního systému.
+			</p>
+			<h4>Zavádění univerzitních rad</h4>
+			<p>
+				Chystaný věcný záměr zavádí univerzitní rady s rozsáhlými pravomocemi a významným podílem
+				externích členů.
+			</p>
+			<p>
+				Namísto posílení autonomie univerzit vzniká další mocenská struktura mezi akademickou obcí a
+				vedením školy.
+			</p>
+			<p>
+				Takové řešení nepřináší více demokracie ani více odpovědnosti. Naopak oslabuje přímou
+				odpovědnost volených akademických orgánů a posiluje vliv orgánů, které nevycházejí z vůle
+				akademické obce.
+			</p>
+			<h4>Nárůst byrokracie a nákladů</h4>
+			<p>
+				Předkladatelé chystaného věcného záměru hovoří o modernizaci vysokého školství. Ve
+				skutečnosti však vznikají nové placené funkce, nové administrativní procesy, nové poradní a
+				řídicí struktury a další vrstva řízení.
+			</p>
+			<p>
+				České vysoké školy nepotřebují více administrativy. Potřebují více prostředků na studenty,
+				výuku, výzkum, laboratoře, knihovny, uměleckou tvorbu a mezinárodní spolupráci.
+			</p>
+			<p>
+				Veřejnost má právo se ptát, proč mají daňoví poplatníci financovat nové rady, nové funkce,
+				nové administrativní postupy a nové vrstvy řízení v situaci, kdy vysoké školy dlouhodobě
+				potřebují především více prostředků na vzdělávání a výzkum.
+			</p>
+			<p>
+				Povede chystaný věcný záměr skutečně ke kvalitnějšímu vzdělávání? Povede k lepšímu výzkumu?
+				Povede ke zvýšení konkurenceschopnosti českých univerzit? Nebo přinese především další
+				byrokracii, vyšší náklady a větší prostor pro politické zásahy do fungování vysokých škol?
+			</p>
+			<h4>Politizace financování</h4>
+			<p>
+				Chystaný věcný záměr zavádí systém víceletých smluv navázaných na vládní priority a vytváří
+				prostor pro politické ovlivňování financování vysokých škol.
+			</p>
+			<p>
+				Univerzity nesmějí být nuceny přizpůsobovat svůj rozvoj momentálním prioritám jakékoliv
+				vlády.
+			</p>
+			<p>Jejich úlohou je sloužit poznání, vzdělávání a celé společnosti.</p>
+		</span>
+		<h3>Proč by to mělo zajímat každého?</h3>
+		<span class="text-left">
+			<p>
+				Upozorňujeme veřejnost, že tento spor není sporem studentů s ministerstvem ani akademiků s
+				vládou. Jde o otázku respektu k ústavnímu pořádku České republiky. Jde o otázku respektu k
+				nálezu Ústavního soudu České republiky. Jde o otázku zachování demokratické samosprávy jedné
+				z nejvýznamnějších veřejných institucí v zemi. Tento spor se týká každé rodiny. Týká se
+				rodičů. Týká se prarodičů. Týká se budoucnosti jejich dětí a vnuků. Dnešní studenti budou
+				zítra lékaři, učiteli, vědci, inženýry, podnikateli, právníky, umělci i pracovníky veřejné
+				správy. Právě oni budou vytvářet hodnoty, na nichž bude stát budoucí prosperita České
+				republiky. Právě oni budou financovat zdravotnictví, sociální systém i důstojné důchody
+				budoucích generací.
+			</p>
+			<p>
+				Proto záleží na tom, zda budou studovat na univerzitách založených na svobodě, odpovědnosti
+				a samosprávě, nebo v systému podléhajícím stále silnějším politickým zásahům, centralizaci a
+				byrokratické kontrole.
+			</p>
+			<p>
+				Silné univerzity nejsou luxusem. Jsou podmínkou ekonomické prosperity, kulturního rozvoje i
+				demokratické stability země.
+			</p>
+			<p>
+				Dne 6. 12. 2026<br />
+				Koordinační tým<br />
+				Výboru solidarity studentů
+			</p>
+		</span>
+	</section>
+
+	<section>
 		<h2>PROHLÁŠENÍ VÝBORU SOLIDARITY STUDENTŮ KE DNI 10.&nbsp;11.&nbsp;2026</h2>
 		<p>
 			Za poslední dva týdny se nám podařilo propojit se studenty středních a vysokých škol napříč
@@ -27,7 +209,7 @@
 		</p>
 	</section>
 
-	<section>
+	<!-- <section>
 		<h2>PROHLÁŠENÍ VÝBORU SOLIDARITY STUDENTŮ KE DNI 3.&nbsp;11.&nbsp;2026</h2>
 		<p>
 			Pro otevření dialogu všech iniciativ bychom rádi vyjasnili podstatu <span
@@ -49,7 +231,7 @@
 			V případě informační nejasnosti týkající se propojení jednotlivých studentských iniciativ se
 			neváhejte obrátit na jakoukoli konkrétní iniciativu, která vás spojí s jednotlivými vedoucími.
 		</p>
-	</section>
+	</section> -->
 
 	<section>
 		<h2>AKTUÁLNÍ PROHLÁŠENÍ A VÝZVA K ZAPOJENÍ:</h2>
