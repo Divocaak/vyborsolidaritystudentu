@@ -71,7 +71,7 @@
 		scroll-behavior: smooth;
 	}
 
-	:global(h1, h2, h3) {
+	:global(h1, h2, h3, h4) {
 		font-weight: 900;
 	}
 	:global(a),
@@ -92,6 +92,14 @@
 
 	:global(h2) {
 		font-size: var(--text-36);
+	}
+
+	:global(h3) {
+		font-size: var(--text-32);
+	}
+
+	:global(h4) {
+		font-size: var(--text-24);
 	}
 
 	:global(p),
